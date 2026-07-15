@@ -37,10 +37,10 @@ public class ReporteService {
       // no hace falta un update
    }
 
-   public void actualizar2(Reporte reporte) {
+  /*  public void actualizar2(Reporte reporte) {
       Reporte reporteBase = this.buscarPorId(reporte.getId());
 
-   }
+   } */
 
    public void eliminar(Integer id) {
       this.impl.delete(buscarPorId(id));
