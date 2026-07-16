@@ -16,7 +16,7 @@ public class ReporteService {
    private ReporteRepositoryImpl impl;
 
    public List<Reporte> buscarTodos() {
-      return  (List<Reporte>) this.impl.findAll();
+      return  this.impl.findAll().list();
    }
 
    public Reporte buscarPorId(Integer id) {
