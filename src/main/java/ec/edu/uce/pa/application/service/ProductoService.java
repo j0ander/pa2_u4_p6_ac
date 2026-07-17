@@ -17,7 +17,7 @@ public class ProductoService {
     private ProductoRepositoryImpl productoRepositoryImpl;
 
     public List<Producto> buscarTodos() {
-        return (List<Producto>) this.productoRepositoryImpl.findAll();
+        return  this.productoRepositoryImpl.findAll().list();
     }
 
     public Producto buscarPorId(Integer id) {
