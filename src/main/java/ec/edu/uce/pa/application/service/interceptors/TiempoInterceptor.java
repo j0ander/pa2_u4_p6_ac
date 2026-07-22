@@ -22,7 +22,7 @@ public class TiempoInterceptor {
         long fin = System.currentTimeMillis();
 
         System.out.println("Fín del método: " + context.getMethod().getName());
-        System.out.println("Tiempo de ejecución: " + (fin - inicio) + " ms");
+        //System.out.println("Tiempo de ejecución: " + (fin - inicio) + " ms");
 
         return resultado;
     }
